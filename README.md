@@ -205,6 +205,7 @@ The final program was compiled and tested manually, and the results were compare
 ### Prompt Used
 ‘Act as a Java tutor. Help me design pseudocode for Linear Search in Real
 Applications. Do not write full code until I explain the algorithm back to you.’
+
 ### Adopted Choices
 
 | Choice | Why |
