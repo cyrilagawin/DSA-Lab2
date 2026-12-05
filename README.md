@@ -80,14 +80,16 @@ Reaches the end of the list without a match. Returns -1. Total comparisons: 5 (W
 
 ### Manual Trace for 'Java' (countMatches):
 - Inspects all indices from 0 to 4 sequentially. Matches are found at index 1 and index 3. Total comparisons: 5. Total count: 2
+
 ## Test Results
 
-| Test Case | Target | findFirst() | countMatches() |
+| Test Case | Input/Action | Expected | Actual |
 |---|---|---:|---:|
-| Target at first position | C | 0 | 1 |
-| Target at last position | SQL | 4 | 1 |
-| Target missing | Python | -1 | 0 |
-| Repeated titles | Java | 1 | 2 |
+| Target at first position | Search for "C" in [C, Java, DSA, Java, SQL]   | 0 | 0 |
+| Target at last position | Search for "SQL" in [C, Java, DSA, Java, SQL]   | 4 | 4 |
+| Target duplicate  | Search for "Java" using findFirst   | 1 | 1 |
+| Target missing | Search for "Python" in [C, Java, DSA, Java, SQL]   | -1 | 0 |
+| Count duplicate copies | Count matches for "Java" on the shelf  | 1 | 2 |
 
 ## Linear Search
 
