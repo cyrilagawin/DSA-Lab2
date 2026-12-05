@@ -9,6 +9,22 @@ The program uses an array of library titles and provides two search methods:
 - `findFirst()` - finds the index of the first matching title.
 - `countMatches()` - counts how many times a title appears in the array.
 
+## Programs Used
+
+The program uses this local library list:
+
+`[C, Java, DSA, Java, SQL]`
+
+The program tests different search situations, including:
+
+- Target at the first position
+- Target at the last position
+- Target not found
+- Repeated titles
+- Adjacent duplicate titles
+- Null input handling (null target, null element)
+- Manual traces for `Java` and `Python`
+
 ## Methods
 
 ### findFirst()
@@ -38,6 +54,32 @@ Both methods compare with `target.equals(items[i])` rather than `==`, so strings
 are compared by value and a `null` element in the array cannot cause a
 `NullPointerException`.
 
+## Manual Tracing
+
+### Manual Trace for 'C' (findFirst): 
+- Index 0: Inspect "C"  Match found! (1st comparison). Stops search and returns index  0. 
+
+### Manual Trace for 'Java' (findFirst):
+- Index 0: Inspect "C"  Does not match the target (1st comparison). 
+- Index 1: Inspect "Java"  Match found! (2nd comparison). Stops search and returns index 1.
+
+### Manual Trace for 'SQL' (findFirst): 
+- Index 0: Inspect "C" (1st comparison).
+- Index 1: Inspect "Java" (2nd comparison). 
+- Index 2: Inspect "DSA" (3rd comparison). 
+- Index 3: Inspect "Java" (4th comparison). 
+- Index 4: Inspect "SQL"  → Match found! (5th comparison). Stops search and returns index 4. 
+
+### Manual Trace for 'Python' (findFirst): 
+- Index 0: Inspect "C" (1st comparison). 
+- Index 1: Inspect "Java" (2nd comparison).
+-  Index 2: Inspect "DSA" (3rd comparison).
+- Index 3: Inspect "Java" (4th comparison). 
+- Index 4: Inspect "SQL" (5th comparison). 
+Reaches the end of the list without a match. Returns -1. Total comparisons: 5 (Worst Case). 
+
+### Manual Trace for 'Java' (countMatches):
+- Inspects all indices from 0 to 4 sequentially. Matches are found at index 1 and index 3. Total comparisons: 5. Total count: 2
 ## Test Results
 
 | Test Case | Target | findFirst() | countMatches() |
